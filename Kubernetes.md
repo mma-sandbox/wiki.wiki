@@ -1,4 +1,4 @@
-Kubernetes
+Kubernetes install guide
 =
 Ubuntu server 17.04 x64
 
