@@ -7,14 +7,14 @@ Dependencies (on master/node)
 Set hostname if needed:
 ```
 sudo hostnamectl set-hostname <host_name>
-sudo apt update && sudo apt install -y apt-transport-https
-sudo apt install docker.io
+sudo apt-get update && sudo apt-get install -y apt-get-transport-https
+sudo apt-get install docker.io
 sudo systemctl start docker
 sudo systemctl enable docker
-sudo curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | apt-key add
-sudo echo "deb http://apt.kubernetes.io/ kubernetes-xenial main" > /etc/apt/sources.list.d/kubernetes.list
-apt update
-apt install -y kubelet kubeadm kubectl kubernetes-cni
+sudo curl -s https://packages.cloud.google.com/apt-get/doc/apt-get-key.gpg | apt-get-key add
+sudo echo "deb http://apt-get.kubernetes.io/ kubernetes-xenial main" > /etc/apt-get/sources.list.d/kubernetes.list
+apt-get update
+apt-get install -y kubelet kubeadm kubectl kubernetes-cni
 ```
 
 Initialize (on master)
