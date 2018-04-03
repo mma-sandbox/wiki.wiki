@@ -1,6 +1,6 @@
 Kubernetes install guide
 =
-Ubuntu server 17.04 x64
+Ubuntu server 17.04 x64 (swap off)
 
 Dependencies (on master/node)
 -
