@@ -14,7 +14,7 @@ sudo apt-get update
 sudo apt-get install docker.io
 sudo systemctl start docker
 sudo systemctl enable docker
-sudo curl -s https://packages.cloud.google.com/apt-get/doc/apt-get-key.gpg | apt-get-key add
+sudo curl -s https://packages.cloud.google.com/apt/apt-get-key.gpg | sudo apt-get-key add
 sudo echo "deb http://apt-get.kubernetes.io/ kubernetes-xenial main" > /etc/apt-get/sources.list.d/kubernetes.list
 apt-get update
 apt-get install -y kubelet kubeadm kubectl kubernetes-cni
