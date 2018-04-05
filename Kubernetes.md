@@ -29,8 +29,8 @@ sudo echo "deb http://apt.kubernetes.io/ kubernetes-xenial main" > /etc/apt/sour
 ```
 
 ```
-apt-get update
-apt-get install -y kubelet kubeadm kubectl kubernetes-cni
+sudo apt-get update
+sudo apt-get install -y kubelet kubeadm kubectl kubernetes-cni
 ```
 
 Initialize (on master)
