@@ -15,11 +15,15 @@ sudo apt-get install docker.io
 sudo systemctl start docker
 sudo systemctl enable docker
 ```
-* U17.04 ```
+
+* U17.04 
+```
 curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-get-key add
 sudo echo "deb http://apt.kubernetes.io/ kubernetes-xenial main" > /etc/apt-get/sources.list.d/kubernetes.list
 ```
-* U16LTS ```
+
+* U16LTS 
+```
 curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add
 sudo echo "deb http://apt.kubernetes.io/ kubernetes-xenial main" > /etc/apt/sources.list.d/kubernetes.list
 ```
