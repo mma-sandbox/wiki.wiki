@@ -6,3 +6,18 @@ openssl req -x509 -new -nodes -key myCA.key -sha256 -days 1825 -out myCA.pem
 Windows7: certutil –addstore -enterprise –f "Root" <pathtocertificatefile>
 
 `openssl genrsa -out dev.mergebot.com.key 2048 openssl req -new -key dev.mergebot.com.key -out dev.mergebot.com.csr`
+
+dev.mergebot.com.ext:
+```
+authorityKeyIdentifier=keyid,issuer
+basicConstraints=CA:FALSE
+keyUsage = digitalSignature, nonRepudiation, keyEncipherment, dataEncipherment
+subjectAltName = @alt_names
+
+[alt_names]
+DNS.1 = dev.mergebot.com
+DNS.2 = dev.mergebot.com.192.168.1.19.xip.io
+```
+
+`openssl x509 -req -in dev.mergebot.com.csr -CA myCA.pem -CAkey myCA.key -CAcreateserial \
+-out dev.mergebot.com.crt -days 1825 -sha256 -extfile dev.mergebot.com.ext`
