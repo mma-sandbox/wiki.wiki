@@ -8,9 +8,7 @@ Set hostname if needed:
 ```
 sudo hostnamectl set-hostname <host_name>
 sudo apt-get update
-```
-`sudo apt-get install -y apt-transport-https` fails on Ubuntu 16.04.4 LTS
-```
+sudo apt-get install -y apt-transport-https
 sudo apt-get install docker.io
 sudo systemctl start docker
 sudo systemctl enable docker
