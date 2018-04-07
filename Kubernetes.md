@@ -84,7 +84,7 @@ kubernetes-dashboard   NodePort   10.105.25.146   <none>        443:30748/TCP   
 
 Dashboard address `https://<master_ip>:30748/#!/login`
 
-# konfiguracja admina dashboardu: dashboard-user.yaml
+# Dashboard Admin: dashboard-user.yaml
 Create file `dashboard-user.yaml`:
 ```
 apiVersion: v1
