@@ -19,5 +19,4 @@ DNS.1 = dev.mergebot.com
 DNS.2 = dev.mergebot.com.192.168.1.19.xip.io
 ```
 
-`openssl x509 -req -in cert.csr -CA cert.pem -CAkey ca-cert.key -CAcreateserial \
--out cert.crt -days 1825 -sha256 -extfile cert.ext`
+`openssl x509 -req -in cert.csr -CA cert.pem -CAkey ca-cert.key -CAcreateserial -out cert.crt -days 1825 -sha256 -extfile cert.ext`
