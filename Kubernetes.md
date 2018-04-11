@@ -10,6 +10,8 @@ sudo hostnamectl set-hostname <host_name>
 sudo apt-get update
 sudo apt-get install -y apt-transport-https
 sudo apt-get install docker.io
+sudo cp ca-cert.pem /usr/local/share/ca-certificates/ca-cert.crt
+sudo update-ca-certificates
 sudo systemctl start docker
 sudo systemctl enable docker
 curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add
