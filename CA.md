@@ -31,5 +31,5 @@ echo -n | openssl s_client -connect HOST:PORTNUMBER | sed -ne '/-BEGIN CERTIFICA
 
 ### Java import CA
 ```
-keytool -import -noprompt -trustcacerts -file cpmqwebdev.crt -keystore cacerts -storepass changeit
+keytool -alias server_name -import -noprompt -trustcacerts -file server_name.crt -keystore cacerts -storepass changeit
 ```
