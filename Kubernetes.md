@@ -7,9 +7,10 @@ Dependencies (on master/node)
 Set hostname if needed:
 ```
 sudo hostnamectl set-hostname <host_name>
-sudo apt-get update
-sudo apt-get install -y apt-transport-https
-sudo apt-get install docker.io
+sudo apt update
+sudo apt install -y apt-transport-https
+sudo apt install nfs-common
+sudo apt install docker.io
 sudo cp ca-cert.pem /usr/local/share/ca-certificates/ca-cert.crt
 sudo update-ca-certificates
 sudo systemctl start docker
@@ -19,8 +20,8 @@ echo "deb http://apt.kubernetes.io/ kubernetes-xenial main" | sudo tee --append 
 ```
 
 ```
-sudo apt-get update
-sudo apt-get install -y kubelet kubeadm kubectl kubernetes-cni
+sudo apt update
+sudo apt install -y kubelet kubeadm kubectl kubernetes-cni
 ```
 
 Initialize (on master)
